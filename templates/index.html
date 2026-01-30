@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Movie Guesser</title>
+</head>
+
+<body>
+    <h1>Guess the movie: fun edition🎥🎟️🍿</h1>
+
+    <p>
+        Hi! Welcome to my quiz, where I explain movie plots as badly as possible
+        and YOU try to guess which movie it describes.
+    </p>
+
+    <p>Have fun and good luck! .☘︎ ݁˖</p>
+
+    <p>{{ message }}</p>
+    {% if not finished %}
+    <form method="POST">
+        <input type="text" name="guess" autofocus>
+        <button type="submit">Give it a shot!</button>
+    </form>
+    {% endif %}
+
+    {% if finished %}
+    <p><a href="/reset">↺ Restart quiz</a></p>
+{% endif %}
+
+</body>
+</html>
